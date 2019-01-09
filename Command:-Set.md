@@ -10,7 +10,7 @@ Change a Graveyard attribute. Tab completion supported for graveyard name and at
 * discoverymessage - the custom discovery message for a graveyard
 * respawnmessage - the custom respawn message for a graveyard
 * safetytime - the custom safety cooldown time (in seconds) for a graveyard
-* group - the permission group for a graveyard's permission group. Only players with the permission `group.<group_name>` will have access to the Graveyard.
+* group - the permission group for a graveyard. Only players with the permission `group.<group_name>` will have access to the Graveyard.
 
 Required permissions:
 
