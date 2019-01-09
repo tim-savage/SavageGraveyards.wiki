@@ -1,4 +1,4 @@
-/graveyard create <graveyard name>
+/graveyard create &lt;graveyard name&gt;
 
 Creates a new graveyard at player's current location, including facing direction, with given name.
 
