@@ -6,4 +6,14 @@
 
 [Forget Command](https://github.com/tim-savage/SavageGraveyards/wiki/Command:-Forget) Allows removing a graveyard from a player's list of discovered graveyards, requiring the player to rediscover the graveyard.
 
-[List Command](https://github.com/tim-savage/SavageGraveyards/wiki/Command:-List) Displays a list of graveyards
+[List Command](https://github.com/tim-savage/SavageGraveyards/wiki/Command:-List) Displays a list of graveyards.
+
+[Reload Command](https://github.com/tim-savage/SavageGraveyards/wiki/Command:-Reload) Reloads all configuration settings.
+
+[Set Command](https://github.com/tim-savage/SavageGraveyards/wiki/Command:-Set) Allows setting attributes for a graveyard.
+
+[Show Command](https://github.com/tim-savage/SavageGraveyards/wiki/Command:-Show) Displays attributes of a graveyard.
+
+[Status Command](https://github.com/tim-savage/SavageGraveyards/wiki/Command:-Status) Displays plugin settings.
+
+[Teleport Command](https://github.com/tim-savage/SavageGraveyards/wiki/Command:-Telepor) Teleports player to a graveyard.
