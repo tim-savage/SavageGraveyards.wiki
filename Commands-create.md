@@ -1,8 +1,8 @@
 /graveyard create [graveyard name]
 
-Create a new DeathSpawn at player's current location with given name.
+Creates a new graveyard at player's current location, including facing direction, with given name.
 
-Display name may include all alphanumeric characters, including spaces. Underscore characters will be converted to spaces. Text formatting and color codes are also permitted.
+The typed name may include all alphanumeric characters, including spaces. Underscore characters will be converted to spaces. Text formatting and color codes are also permitted, and will be used when the graveyard name is displayed in messages.
 
 Required permission: graveyard.create (child node of graveyard.admin)
 
