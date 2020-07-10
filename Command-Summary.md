@@ -16,4 +16,4 @@
 
 [Status Command](https://github.com/tim-savage/SavageGraveyards/wiki/Command:-Status) Displays plugin settings.
 
-[Teleport Command](https://github.com/tim-savage/SavageGraveyards/wiki/Command:-Telepor) Teleports player to a graveyard.
+[Teleport Command](https://github.com/tim-savage/SavageGraveyards/wiki/Command:-Teleport) Teleports player to a graveyard.
