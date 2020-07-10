@@ -1,160 +1,26 @@
-These are the permissions nodes as defined in the plugin.yml file:
-
-```
-graveyard.respawn:
-  description: Allow player to respawn after death at nearest graveyard location.
-  default: true
-        
-graveyard.closest:
-  description: View the closest graveyard to player's current location.
-  default: op
-    
-graveyard.create:
-  description: Create a new graveyard at current location.
-  default: op
-
-graveyard.overwrite:
-  description: Overwrite an existing graveyard with a new graveyard at current location.
-  default: op
-
-graveyard.delete:
-  description: Allows deleting a graveyard location.
-  default: op
-
-graveyard.discover:
-  description: Allow player to discover hidden graveyards.
-  default: true
-
-graveyard.forget:
-  description: Remove a graveyard from a player's memory.
-  default: op
-
-graveyard.help:
-  description: Display help for graveyard commands.
-  default: true
-
-graveyard.list:
-  description: Allow use of the list command to show graveyard names.
-  default: true
-
-graveyard.list.disabled:
-  description: Allow disabled graveyards to be displayed by the list command.
-  default: op
-
-graveyard.list.hidden:
-  description: Allow hidden graveyards to be displayed by the list command.
-  default: op
-
-graveyard.reload:
-  description: Allows reloading the config file.
-  default: op
-
-graveyard.set:
-  description: Allows use of the set command.
-  default: op
-
-graveyard.set.enabled:
-  description: Allows setting a graveyard enabled status.
-  default: op
-  children:
-    graveyard.set: true
-
-graveyard.set.group:
-  description: Allows setting graveyard group.
-  default: op
-  children:
-    graveyard.set: true
-
-graveyard.set.hidden:
-  description: Allows setting a graveyard hidden status.
-  default: op
-  children:
-    graveyard.set: true
-
-graveyard.set.location:
-  description: Allows setting a graveyard location.
-  default: op
-  children:
-    graveyard.set: true
-
-graveyard.set.displayname:
-  description: Allows setting a graveyard name.
-  default: op
-  children:
-    graveyard.set: true
-
-graveyard.set.discoveryrange:
-  description: Allows setting a graveyard range.
-  default: op
-  children:
-    graveyard.set: true
-
-graveyard.set.discoverymessage:
-  description: Allows setting graveyard discovery message.
-  default: op
-  children:
-    graveyard.set: true
-
-graveyard.set.respawnmessage:
-  description: Allows setting graveyard respawn message.
-  default: op
-  children:
-    graveyard.set: true
-
-graveyard.set.safetytime:
-  description: Allows setting graveyard safety time.
-  default: op
-  children:
-    graveyard.set: true
-
-graveyard.show:
-  description: Display named graveyard attributes.
-  default: op
-
-graveyard.status:
-  description: Allows display of config settings.
-  default: op
-
-graveyard.teleport:
-  description: Allows player to teleport to a graveyard location.
-  default: op
-
-graveyard.set.*:
-  description: Allows setting all attributes.
-  default: op
-  children:
-    graveyard.set: true
-    graveyard.set.name: true
-    graveyard.set.location: true
-    graveyard.set.range: true
-    graveyard.set.enabled: true
-    graveyard.set.group: true
-    graveyard.set.hidden: true
-    graveyard.set.discoverymessage: true
-    graveyard.set.respawnmessage: true
-    graveyard.set.safetytime: true
-
-graveyard.admin:
-  description: Allows all admin commands.
-  default: op
-  children:
-    graveyard.closest: true
-    graveyard.create: true
-    graveyard.delete: true
-    graveyard.forget: true
-    graveyard.list.disabled: true
-    graveyard.list.hidden: true
-    graveyard.reload: true
-    graveyard.set: true
-    graveyard.set.enabled: true
-    graveyard.set.group: true
-    graveyard.set.hidden: true
-    graveyard.set.location: true
-    graveyard.set.name: true
-    graveyard.set.discoveryrange: true
-    graveyard.set.discoverymessage: true
-    graveyard.set.respawnmessage: true
-    graveyard.set.safetytime: true
-    graveyard.show: true
-    graveyard.status: true
-    graveyard.teleport: true
+Permission Node | Description | Default
+--------------- | ----------- | -------
+graveyard.respawn | Allows player to respawn after death at nearest Graveyard location. | true
+graveyard.discover | Allows player to discover hidden Graveyards. | true
+graveyard.list | Allows player to list Graveyards. | true
+group.&lt;group&gt; | Allow discovery and respawn at Graveyards with group set to &lt;group&gt;. | false
+graveyard.admin | Parent node that includes all of the following admin permissions. | op
+graveyard.list.disabled | Allows player to view disabled Graveyards in list output. | op
+graveyard.list.hidden | Allows player to view undiscovered Graveyards in list output. | op
+graveyard.closest | Allows command to show name of nearest Graveyard location. | op
+graveyard.create | Allows command to create a new Graveyard at current location. | op
+graveyard.delete | Allows command to delete a Graveyard location. | op
+graveyard.reload | Allows command to reload the configuration file. | op
+graveyard.set.* | Allows setting all Graveyard attributes. | op
+graveyard.set.enabled | Allows command to set a Graveyard's enabled status. | op
+graveyard.set.hidden | Allows command to set a Graveyard's hidden status. | op
+graveyard.set.location | Allows command to reset a Graveyard's location to player's current location. | op
+graveyard.set.name | Allows command to change a Graveyard's display name. | op
+graveyard.set.discoveryrange | Allows command to set a Graveyard's discovery range. | op
+graveyard.set.discoverymessage | Allows command to set a Graveyard's custom discovery message. | op
+graveyard.set.respawnmessage | Allows command to set a Graveyard's custom respawn message. | op
+graveyard.set.safetytime | Allows command to set a Graveyard's custom safety cooldown time. | op
+graveyard.show | Allows command to display a Graveyard's attributes and settings. | op
+graveyard.status | Allows command to display plugin settings. | op
+graveyard.teleport | Allows command to teleport to a Graveyard's location. | op
+graveyard.overwrite | Allows overwriting an existing Graveyard with create command. (Not a child node of graveyard.admin, needs to be set explicitly. | op
